@@ -1,10 +1,24 @@
+## TCPExec descontinuado
+
+**A partir de 01/01/2027, o TCPExec não receberá mais atualizações.** Para continuar recebendo correções, migre para o **TCPDesk 3.1.x**, a partir da versão **3.1.20**.
+
+**[Baixar o TCPDesk no GitHub](https://github.com/Dorflex-DD/TCPDesk-releases/releases)** · **[Baixar o TCPDesk no GitLab](https://gitlab.com/fabioffg/TCPDesk/-/releases)**
+
+1. Salve suas alterações e guarde uma cópia completa do TCPExec em um ZIP protegido. Inclua os dados, as configurações e os logs.
+2. Se o TCPExec oferecer **Configurações → Atualização → Atualizar para o TCPDesk**, siga as instruções. Caso contrário, extraia o TCPDesk em uma pasta separada e use **Configurações → Backup → Importar do TCPExec** no TCPDesk.
+3. Confira os equipamentos, as credenciais e o histórico. Mantenha o ZIP original para recuperação. Alterações feitas no TCPDesk não voltam ao TCPExec.
+
+*TCPExec has been discontinued. Updates end on January 1, 2027. Back up TCPExec before migrating to TCPDesk 3.1.x (3.1.20 or later in this series). Keep the original backup until you have verified the imported data.*
+
+---
+
 <p align="center"><img src="telas/banner.png" alt="TCPExec" width="100%"></p>
 
 <p align="center">
 <a href="https://github.com/Dorflex-DD/TCPExec/releases/latest"><img src="https://img.shields.io/github/v/release/Dorflex-DD/TCPExec?label=vers%C3%A3o&amp;color=0B5CAD" alt="Versão estável / Stable release"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6"> <img src="https://img.shields.io/badge/.NET-11-512BD4">
 </p>
 
-<p align="center"><a href="https://github.com/Dorflex-DD/TCPExec/releases/latest"><b>Baixar a versão estável / Download the latest release</b></a></p>
+<p align="center"><a href="https://github.com/Dorflex-DD/TCPExec/releases/latest"><b>Versões anteriores do TCPExec / TCPExec downloads</b></a></p>
 
 <p align="center"><b>A estação de trabalho do técnico de redes: acesse e mande comandos para um equipamento ou para centenas de uma vez.</b><br><i>The network technician's workstation: access and send commands to one device or hundreds at once.</i></p>
 
